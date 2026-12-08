@@ -274,7 +274,7 @@ useEffect(() => {
             </p>
 
             <h2 className="mt-1 text-2xl lg:text-3xl xl:text-4xl font-black text-white tracking-wide">
-              T10 BLAST
+              NEW YEAR CUP
             </h2>
 
           </div>

@@ -116,7 +116,7 @@ const generatePDF = async () => {
         font-size:30px;
         font-weight:900;
         letter-spacing:4px;
-      ">T10 BLAST</div>
+      ">NEW YEAR CUP</div>
 
      
 
